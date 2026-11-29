@@ -14,7 +14,7 @@ deprecated=False
 
 changelog=
     4.3.10 : Use valid, unique R12 DXF layer names for 2D and 3D profile exports (issue #105).
-    4.3.9 : Add automated compatibility and regression checks, packaging validation and concise contributor documentation.
+    4.3.9 : Document compatibility, local regression checks and ZIP packaging.
     4.3.8 : Add graph CSV Save As for both plotting backends, with labelled source columns and blank missing values.
     4.3.7 : Fix raster, point and mesh sampling, CRS/chainage and slope calculations, multipart selection, source tracking, plot lifecycle and graph/DXF output with NoData gaps.
     4.3.6 : Fix Qt5 graphics callbacks, including scene changes and plot bounds updates; retain Qt6 behaviour.
