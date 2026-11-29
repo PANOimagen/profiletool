@@ -5,7 +5,7 @@ qgisMaximumVersion=4.99
 description=Plots terrain profile
 about=This tool plots profile lines from raster layers or point vector layer with elevation field. Supports multiple lines as well as graph export to svg, pdf, png or csv file. Supports 3D polyline export to dxf. 
 category=Raster
-version=4.3.4
+version=4.3.10
 author=Borys Jurgiel - Patrice Verchere - Etienne Tourigny - Javier Becerra
 email=javier@panoimagen.com
 supportsQt6=True
@@ -13,6 +13,12 @@ experimental=False
 deprecated=False
 
 changelog=
+    4.3.10 : Use valid, unique R12 DXF layer names for 2D and 3D profile exports (issue #105).
+    4.3.9 : Document compatibility, local regression checks and ZIP packaging.
+    4.3.8 : Add graph CSV Save As for both plotting backends, with labelled source columns and blank missing values.
+    4.3.7 : Fix raster, point and mesh sampling, CRS/chainage and slope calculations, multipart selection, source tracking, plot lifecycle and graph/DXF output with NoData gaps.
+    4.3.6 : Fix Qt5 graphics callbacks, including scene changes and plot bounds updates; retain Qt6 behaviour.
+    4.3.5 : Remove obsolete QGIS 2 compatibility shims and simplify source ZIP packaging for QGIS 3/4.
     4.3.4 : Remaining fixes for QGIS4 support (#108 by @Githubcopilot111)
     4.3.3 : QGIS4 support (#106 by @kannes)
     4.3.2 : Add support for picking and saving profile points when "Link mouse position" and "Tools Settings > Save seleted points..." are enabled(by Christoph Candido - github/cxcandid)
